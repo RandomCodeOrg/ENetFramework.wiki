@@ -1,1 +1,3 @@
 Welcome to the ENetFramework wiki!
+
+We hope that we can soon provide you with more information. But for now we would like to recommend the [Creating an ENetFramework Web Application](https://github.com/RandomCodeOrg/ENetFramework/wiki/Creating-an-ENetFramework-Web-Application) article, the projects [readme](https://github.com/RandomCodeOrg/ENetFramework/blob/master/README.md) or the contained example application.
