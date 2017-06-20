@@ -50,5 +50,31 @@ Because of this we need to provide some information about the application server
 
 ![Screenshot Build Action](https://github.com/RandomCodeOrg/ENetFramework/blob/doc/images/buildaction.png?raw=true)
 
+4. Insert the following code into the created 'Index.xml' file
+
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<html xmlns="http://randomcodeorg.github.com/ENetFramework/xhtml"
+      xmlns:net="http://randomcodeorg.github.com/ENetFramework" >
+
+  <head>
+    <title>My first application</title>
+  </head>
+
+  <body>
+    <h1>Welcome</h1>
+    <p>
+      I can use plain old html tages in <net:Text Content="combination with framework elements" />!
+    </p>
+    <p>
+      The current time is:
+      <i>
+        <net:Text Content="$DateTime.Now$"/>
+      </i>
+    </p>
+  </body>
+
+</html>
+```
 
 
