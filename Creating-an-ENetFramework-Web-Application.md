@@ -43,4 +43,12 @@ Because of this we need to provide some information about the application server
 
 `YOUR_PLUTODIR` is the path to the directory containing the executables for the Pluto application server you downloaded during the 'Prerequisites' section. The `-RemoteLoading` flag enables your application to use assemblies which have been downloaded from a remote source (such as the server executables you have downloaded from this repository). If you want to omit this flag, you can unblock the downloaded files by following [this blogpost](https://blogs.msdn.microsoft.com/delay/p/unblockingdownloadedfile/).
 
+## The first view
+1. Create a new folder within your project an call it 'Views'.
+2. Create a new XML file named 'Index.xml' Inside the views folder.
+3. Set the build action of the created file to 'Embedded Resource'
+
+![Screenshot Build Action](https://github.com/RandomCodeOrg/ENetFramework/blob/doc/images/buildaction.png?raw=true)
+
+
 
