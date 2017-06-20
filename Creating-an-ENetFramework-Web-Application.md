@@ -115,4 +115,25 @@ public class ApplicationController {
 ```
 The `[Managed]` attribute tells the application container that this is the implementation of a managed resource. Every resource has a predefined lifecycle. The used `ApplicationScoped` attribute means that an instance of this resource should be created during the application startup. The created instance will be available as long as the application runs and disposed during shutdown.
 
-Note that the application container requires an accessible default constructor in order to create an instance of such resource classes. **Another warning about constructors**: The construction of a resource requires the application container to do much more work than just calling the appropriate constructor. In fact most of the work is done right after the instantiation of the resources constructor. That's the reason why the resource might not be completely ready at the time the constructor is called. But you can add a `[PostConstruct]` attribute to a public parameterless instance method that will then be called when the resource construction is completed.  
+Note that the application container requires an accessible default constructor in order to create an instance of the resources class. **Another warning about constructors**: The construction of a resource requires the application container to do much more work than just calling the appropriate constructor. In fact most of the work is done right after the instantiation of the resources constructor. That's the reason why the resource might not be completely ready at the time the constructor is called. But you can add a `[PostConstruct]` attribute to a public parameterless instance method that will then be called when the resource construction is completed.
+
+## Using a controller
+1. To demonstrate the created controller open the 'Views/Index.xml' file.
+2. Insert the following XML right before the closing `</html>` tag
+```xml
+<p>
+  The startup time was:
+  <i>
+    <net:Text Content="$applicationController.StartupTime$"/>
+  </i>
+</p>
+```
+3. Save the changes and restart your application
+
+During the evaluation of the used expression (`$applicationController.StartupTime$`) the application server will search for the controller and call the `StartupTime` property. The value returned by the property will then be inserted into the servers response. The resulting output should look like this:
+
+![Screenshot Build Action](https://github.com/RandomCodeOrg/ENetFramework/blob/doc/images/secondrun.png?raw=true)
+
+Note that the second timestamp remains unchanged while the first one is updated for each request.
+
+
