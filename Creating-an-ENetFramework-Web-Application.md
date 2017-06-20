@@ -22,12 +22,14 @@ namespace RandomCodeOrg.TestApp {
     class Program : ENetFrameworkApplication {
 
         static void Main(string[] args) {
-            new Program().Start(args);
+            new Program().Start(args); // This will redirect the runtime arguments
         }
     }
 
 }
 ```
+
+If you would run your project at this stage, you would see a console window appear and immediately disappear. That's because ENetFranework applications are ment to be deployed on an application server. The `ENetFrameworkApplication` class, we used in the previous step, serves as a tool to fire up such an application server. This enables you to run your application straight from your IDE - even in debug mode. The framework is designed to be implementation independent, which means that your application could be deployed to every specification compliant application server.
 
 
 
