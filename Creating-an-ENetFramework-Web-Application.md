@@ -64,7 +64,8 @@ Because of this we need to provide some information about the application server
   <body>
     <h1>Welcome</h1>
     <p>
-      I can use plain old html tages in <net:Text Content="combination with framework elements" />!
+      I can use plain old html tages in
+      <net:Text Content="combination with framework elements" />!
     </p>
     <p>
       The current time is:
