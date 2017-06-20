@@ -77,4 +77,13 @@ Because of this we need to provide some information about the application server
 
 </html>
 ```
-Note that you can use all well known HTML tags in combination with elements introduced by the framework. That's why there are two namespaces used in this example. The default namespace (`xmlns="http://randomcodeorg.github.com/ENetFramework/xhtml"`) is a modified version of the default XHTML namespace, that allows the _new_ elements to be nested within the HTML markup. The _new_ elements (like `<net:Text Content="..." />`) are defined in the namespace declared with `xmlns:net="http://randomcodeorg.github.com/ENetFramework"`.
+Note that you can use all well known HTML tags in combination with elements introduced by the framework. That's why there are two namespaces used in this example. The default namespace (`xmlns="http://randomcodeorg.github.com/ENetFramework/xhtml"`) is a modified version of the default XHTML namespace, that allows the _new_ elements to be nested within the HTML markup. The _new_ elements (like `<net:Text Content="..." />`) are defined in the namespace declared by `xmlns:net="http://randomcodeorg.github.com/ENetFramework"`.
+
+At this point your application is ready for a first test run. So start it up, navigate to [http://localhost:8080](http://localhost:8080) using your favorite browser and you will see the rendered representation of your view. The result should look like this:
+
+![Screenshot Build Action](https://github.com/RandomCodeOrg/ENetFramework/blob/doc/images/firstrun.png?raw=true)
+
+Note that the displayed time changes with every request. That's because the statement `$DateTime.Now$`, used inside the second `net:Text` element, is compiled once and reevaluated for every request.
+
+
+
