@@ -38,7 +38,7 @@ Because of this we need to provide some information about the application server
 ```
 -Container RandomCodeOrg.Pluto -ContainerPath <YOUR_PLUTODIR> -RemoteLoading
 ```
-
+![Screenshot Project Configuration](https://github.com/RandomCodeOrg/ENetFramework/blob/doc/images/debugconfig.PNG?raw=true)
 
 
 `YOUR_PLUTODIR` is the path to the directory containing the executables for the Pluto application server you downloaded during the 'Prerequisites' section. The `-RemoteLoading` flag enables your application to use assemblies which have been downloaded from a remote source (such as the server executables you have downloaded from this repository). If you want to omit this flag, you can unblock the downloaded files by following [this blogpost](https://blogs.msdn.microsoft.com/delay/p/unblockingdownloadedfile/).
