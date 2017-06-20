@@ -31,7 +31,16 @@ namespace RandomCodeOrg.TestApp {
 
 If you would run your project at this stage, you would see a console window appear and immediately disappear. That's because ENetFranework applications are ment to be deployed on an application server. The `ENetFrameworkApplication` class, we used in the previous step, serves as a tool to fire up such an application server. This enables you to run your application straight from your IDE - even in debug mode. The framework is designed to be implementation independent, which means that your application could be deployed to every specification compliant application server.
 
+Because of this we need to provide some information about the application server we want to use. To do so
+
+3. Open your project configuration (within your IDE)
+4. Specify the following command line arguments within the debug configuration section.
+```
+-Container RandomCodeOrg.Pluto -ContainerPath <YOUR_PLUTODIR> -RemoteLoading
+```
 
 
+
+`YOUR_PLUTODIR` is the path to the directory containing the executables for the Pluto application server you downloaded during the 'Prerequisites' section. The `-RemoteLoading` flag enables your application to use assemblies which have been downloaded from a remote source (such as the server executables you have downloaded from this repository). If you want to omit this flag, you can unblock the downloaded files by following [this blogpost](https://blogs.msdn.microsoft.com/delay/p/unblockingdownloadedfile/).
 
 
