@@ -1,5 +1,3 @@
-# Setup
-
 ## Prerequisites
 1. Download the current version of Pluto and extract it to a directory of your choice. The current snaphot can be [found here](https://github.com/RandomCodeOrg/ENetFramework/raw/master/dist/RandomCodeOrg.Pluto-SNAPSHOT.zip).
 2. Create a new console application using your favorite IDE (e.g. Visual Studio, Xamarin, ...)
@@ -84,6 +82,40 @@ At this point your application is ready for a first test run. So start it up, na
 ![Screenshot Build Action](https://github.com/RandomCodeOrg/ENetFramework/blob/doc/images/firstrun.png?raw=true)
 
 Note that the displayed time changes with every request. That's because the statement `$DateTime.Now$`, used inside the second `net:Text` element, is compiled once and reevaluated for every request.
+
+## Creating a controller
+1. Create a folder named 'Controllers' within the project root directory.
+2. Create a class named 'ApplicationController'
+3. Open the class and modify it to look like this
+```cs
+using RandomCodeOrg.ENetFramework.Container;
+
+...
+
+[Managed]
+[ApplicationScoped]
+public class ApplicationController {
+
+
+    private DateTime startupTime;
+
+    public DateTime StartupTime {
+        get {
+            return startupTime;
+        }
+    }
+
+
+    [PostConstruct]
+    public void Init() {
+        startupTime = DateTime.Now;
+    }
+
+}
+```
+
+
+
 
 
 
