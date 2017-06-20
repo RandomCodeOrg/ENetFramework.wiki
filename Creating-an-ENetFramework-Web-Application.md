@@ -77,5 +77,4 @@ Because of this we need to provide some information about the application server
 
 </html>
 ```
-
-
+Note that you can use all well known HTML tags in combination with elements introduced by the framework. That's why there are two namespaces used in this example. The default namespace (`xmlns="http://randomcodeorg.github.com/ENetFramework/xhtml"`) is a modified version of the default XHTML namespace, that allows the _new_ elements to be nested within the HTML markup. The _new_ elements (like `<net:Text Content="..." />`) are defined in the namespace declared with `xmlns:net="http://randomcodeorg.github.com/ENetFramework"`.
