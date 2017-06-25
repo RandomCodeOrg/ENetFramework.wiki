@@ -8,7 +8,7 @@ The `Text` element renders the value specified by the `Content` attribute as pla
 |Content|Expression|The value to be rendered as content text.|
 
 ## Inherits from
-[net:SimpleFrameworkType](net:SimpleFrameworkType/)
+[[net:SimpleFrameworkType]]
 
 # Examples
 ## Using a literal string
