@@ -7,4 +7,4 @@ The base type for simple framework elements.
 | ----------- |--------------- |:-------------|
 
 ## Inherits from
-[net:RenderedType](net:RenderedType)
+[[net:RenderedType]]
