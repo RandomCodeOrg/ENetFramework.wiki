@@ -13,7 +13,11 @@ Normally the application container will not inject objects of managed resources 
 
 <sub>*) Inheritance and attribute relationships were omitted for better readability</sub>
 
-### Call behavior
+### Call behavior 
+Lets assume you would normally implement the `MyDataContext.AddVisitor` method in a way given by the following sequence diagram.
 
+![Sequence diagram for unmanaged calls](https://github.com/RandomCodeOrg/ENetFramework/blob/doc/images/normalseq.png?raw=true)
 
+You would make some data changes and then write them to the database using `DbContext.SaveChanges()`. This means that you have to manage commits and rollbacks by yourself. But if the implementation of your database context applies the  `[PersistenceProvider]` attribute, the container will handle this issue for you. In this case you should avoid calling `DbContext.SaveChanges()` because this will be done automatically. The actual behavior, orchestrated by the application container, will look similar to this:
 
+![Sequence diagram for unmanaged calls](https://github.com/RandomCodeOrg/ENetFramework/blob/doc/images/persistenceseq.png?raw=true)
